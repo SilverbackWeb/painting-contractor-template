@@ -1,0 +1,165 @@
+{
+  "business": {
+    "name": "Pro Coat Painters",
+    "tagline": "Quality Painting That Lasts",
+    "phone": "(555) 123-4567",
+    "email": "info@procoatpainters.com",
+    "address": "123 Main Street",
+    "city": "St. Louis",
+    "state": "MO",
+    "zip": "63101"
+  },
+
+  "theme": {
+    "mode": "light",
+    "primaryColor": "#2563eb",
+    "secondaryColor": "#1e3a5f",
+    "accentColor": "#f59e0b",
+    "lightBg": "#ffffff",
+    "darkBg": "#0f172a",
+    "lightText": "#1e293b",
+    "darkText": "#f8fafc"
+  },
+
+  "logo": {
+    "path": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60'%3E%3Crect width='200' height='60' fill='%231e3a5f'/%3E%3Ctext x='50' y='40' font-family='Arial, sans-serif' font-size='24' font-weight='bold' fill='white'%3EPro Coat%3C/text%3E%3C/svg%3E",
+    "alt": "Pro Coat Painters Logo"
+  },
+
+  "hero": {
+    "headline": "St. Louis's Trusted Painting Professionals",
+    "subheadline": "Interior & exterior painting that transforms your home. Licensed, insured, and committed to quality.",
+    "ctaText": "Get Your Free Estimate",
+    "ctaPhone": true,
+    "backgroundImage": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=1920&h=1080&fit=crop&q=80"
+  },
+
+  "services": [
+    {
+      "title": "Interior Painting",
+      "description": "Transform your living spaces with flawless walls, ceilings, and trim work. We handle prep, priming, and finishing.",
+      "icon": "interior"
+    },
+    {
+      "title": "Exterior Painting",
+      "description": "Protect and beautify your home's exterior with durable, weather-resistant paint that lasts for years.",
+      "icon": "exterior"
+    },
+    {
+      "title": "Cabinet Refinishing",
+      "description": "Give your kitchen a fresh look without the cost of replacement. Expert cabinet painting and refinishing.",
+      "icon": "cabinet"
+    },
+    {
+      "title": "Deck & Fence Staining",
+      "description": "Preserve and enhance your outdoor wood surfaces with professional staining and sealing.",
+      "icon": "deck"
+    },
+    {
+      "title": "Commercial Painting",
+      "description": "Minimize downtime with efficient, professional painting for offices, retail, and industrial spaces.",
+      "icon": "commercial"
+    },
+    {
+      "title": "Color Consultation",
+      "description": "Not sure what colors to choose? Our experts help you find the perfect palette for your space.",
+      "icon": "color"
+    }
+  ],
+
+  "about": {
+    "headline": "Why Homeowners Choose Us",
+    "description": "With over 15 years of experience, we've built our reputation on quality workmanship, clear communication, and respect for your home. Every project gets the same attention to detail—from a single room to an entire house.",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop&q=80",
+    "features": [
+      "Licensed & Fully Insured",
+      "Free Detailed Estimates",
+      "Premium Paints & Materials",
+      "Clean, Professional Crews",
+      "On-Time, On-Budget",
+      "2-Year Workmanship Warranty"
+    ]
+  },
+
+  "testimonials": [
+    {
+      "quote": "They transformed our dated living room into something out of a magazine. Professional from start to finish.",
+      "name": "Sarah M.",
+      "location": "Clayton, MO",
+      "rating": 5
+    },
+    {
+      "quote": "Best painting crew we've ever hired. They were clean, fast, and the exterior looks incredible.",
+      "name": "James T.",
+      "location": "Kirkwood, MO",
+      "rating": 5
+    },
+    {
+      "quote": "Our cabinets look brand new. Saved us thousands compared to replacing them. Highly recommend.",
+      "name": "Lisa R.",
+      "location": "Chesterfield, MO",
+      "rating": 5
+    }
+  ],
+
+  "gallery": {
+    "headline": "Our Recent Work",
+    "images": [
+      { "src": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop&q=80", "alt": "Interior living room painting" },
+      { "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop&q=80", "alt": "Exterior home painting" },
+      { "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&h=600&fit=crop&q=80", "alt": "Cabinet refinishing" },
+      { "src": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800&h=600&fit=crop&q=80", "alt": "Commercial office painting" },
+      { "src": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=600&fit=crop&q=80", "alt": "Deck staining" },
+      { "src": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=600&fit=crop&q=80", "alt": "Interior bedroom painting" }
+    ]
+  },
+
+  "faq": [
+    {
+      "question": "How long does a typical interior paint job take?",
+      "answer": "Most interior projects take 2-5 days depending on the size and prep work needed. We'll give you a clear timeline before we start."
+    },
+    {
+      "question": "Do you move furniture?",
+      "answer": "Yes. We move and cover furniture, protect floors, and leave your home cleaner than we found it."
+    },
+    {
+      "question": "What kind of paint do you use?",
+      "answer": "We use premium paints from Sherwin-Williams and Benjamin Moore. We're happy to discuss options that fit your budget and needs."
+    },
+    {
+      "question": "Are you licensed and insured?",
+      "answer": "Absolutely. We're fully licensed, bonded, and carry comprehensive liability insurance for your protection."
+    },
+    {
+      "question": "Do you offer warranties?",
+      "answer": "Yes. All our work comes with a 2-year workmanship warranty. If anything peels, cracks, or fades due to our work, we'll fix it."
+    }
+  ],
+
+  "serviceAreas": {
+    "headline": "Proudly Serving the Greater St. Louis Area",
+    "areas": [
+      "St. Louis", "Clayton", "Kirkwood", "Webster Groves",
+      "Chesterfield", "Ballwin", "Creve Coeur", "Ladue",
+      "University City", "Brentwood", "Richmond Heights", "Frontenac"
+    ]
+  },
+
+  "contact": {
+    "headline": "Get Your Free Estimate",
+    "subheadline": "Tell us about your project. We'll get back to you within 24 hours.",
+    "formPlaceholder": true
+  },
+
+  "footer": {
+    "copyright": "Pro Coat Painters",
+    "year": "2025"
+  },
+
+  "seo": {
+    "title": "Pro Coat Painters | St. Louis House Painting Contractors",
+    "description": "Professional interior and exterior painting services in St. Louis, MO. Licensed, insured, free estimates. Transform your home today.",
+    "keywords": "painting contractor, house painter, St. Louis painting, interior painting, exterior painting"
+  }
+}
