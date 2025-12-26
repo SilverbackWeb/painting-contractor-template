@@ -290,6 +290,63 @@ A fully configured template will have:
 
 ---
 
+---
+
+## Complete Workflow: From Template to Live Client Site
+
+### Step 1: Show Client the Template
+Share the live template: **https://painting-contractor-template-ao6oywzng.vercel.app/**
+
+Say: *"This is the template. Once we customize it with your business info, colors, and photos, your site will look like this."*
+
+### Step 2: Gather Client Information
+You'll need:
+- **Business name** (e.g., "Fresh Coat Pro")
+- **Phone number** (e.g., "720-555-1234")
+- **Email** (e.g., "hello@freshcoat.com")
+- **Address** (street, city, state, zip)
+- **Brand colors** (primary, secondary - e.g., "green and dark green")
+- **Service areas** (cities served)
+- **About text** (brief description of the company)
+- **Testimonials** (optional - can use template examples initially)
+- **Logo** (optional - if they have one. We can create an SVG or use an image)
+
+### Step 3: Tell Claude to Create the Site
+Once you have the info, tell me:
+
+```
+New painter site:
+Business: Fresh Coat Pro
+Phone: 720-555-1234
+Email: hello@freshcoat.com
+Address: 456 Main St, Denver, CO 80202
+Service areas: Denver, Boulder, Aurora, Longmont
+Primary color: #059669 (green)
+Secondary color: #064e3b (dark green)
+About: Fresh Coat Pro has been serving Denver metro for 12 years with quality interior and exterior painting services.
+```
+
+### Step 4: I Will Automatically:
+1. Clone the template
+2. Update `site-config.json` with all business info
+3. Find matching Unsplash images for:
+   - Hero background (professional painting/home image)
+   - About section image
+   - 6 gallery images (recent work examples)
+4. Customize colors to the brand palette
+5. Create/update logo
+6. Push to a new GitHub repo: `fresh-coat-pro-painting`
+7. Deploy to Vercel
+8. Give you a live preview URL
+
+### Step 5: Review & Launch
+- Review the live site
+- Make any adjustments to copy/colors/images
+- Add client's real photos when available
+- Launch with client's custom domain (optional)
+
+---
+
 ## License
 
 Free to use for client projects.
